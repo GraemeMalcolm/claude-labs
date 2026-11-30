@@ -368,7 +368,7 @@ Your managed agent can now do everything that the agent in the first lab could d
 
 1. Add a custom **MCP server** to the agent, specifying the URL `https://wikipedia.caseyjhand.com/mcp`.
 
-    > **Note**: The MCP server does not require authentication. Don't connect to it in the Console, as you'll be prompted to credentials.
+    > **Note**: The MCP server does not require authentication. Don't connect to it in the Console, as you'll be prompted to enter credentials.
 
 1. In the tool settings for the MCP server, set the **Tool permissions** to **Always allow**..
 
